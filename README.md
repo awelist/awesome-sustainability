@@ -60,6 +60,7 @@ Sustainability focuses on balancing environmental, social, and economic needs to
 - [Solar Protocol](https://solarprotocol.net/) – Web platform hosted across solar-powered servers.
 - [Open Sustainable Technology](https://opensustain.tech/) – Open-source projects addressing sustainability challenges.
 - [Green Software Foundation](https://greensoftware.foundation/) – Tools and principles for sustainable software design.
+- [ClimateSort](https://climatesort.com) – Independent directory and buyer guides for sustainable AI infrastructure vendors, with every profile field sourced.
 
 ## Carbon Tracking & Offsets
 
