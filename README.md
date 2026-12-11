@@ -84,6 +84,7 @@ Sustainability focuses on balancing environmental, social, and economic needs to
 - [Ellen MacArthur Foundation](https://ellenmacarthurfoundation.org/) – Global leader on circular economy strategy and innovation.
 - [ShareWaste](https://sharewaste.com/) – App that connects people with food scraps to composters.
 - [Precious Plastic](https://preciousplastic.com/) – Open-source project for plastic recycling systems.
+- [WorksTogether](https://www.workstogether.online) – Free compatibility checker for chargers, laptops, phones, docks, and RAM/SSD upgrades, based on verified manufacturer specs.
 
 ## Policy & Advocacy
 
