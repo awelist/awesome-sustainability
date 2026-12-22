@@ -84,6 +84,7 @@ Sustainability focuses on balancing environmental, social, and economic needs to
 - [Ellen MacArthur Foundation](https://ellenmacarthurfoundation.org/) – Global leader on circular economy strategy and innovation.
 - [ShareWaste](https://sharewaste.com/) – App that connects people with food scraps to composters.
 - [Precious Plastic](https://preciousplastic.com/) – Open-source project for plastic recycling systems.
+- [TossMap](https://tossmap.com/data/) – Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
 
 ## Policy & Advocacy
 
