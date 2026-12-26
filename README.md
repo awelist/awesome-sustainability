@@ -78,6 +78,7 @@ Sustainability focuses on balancing environmental, social, and economic needs to
 - [FAO Agroecology Knowledge Hub](https://www.fao.org/agroecology/en/) – Resources from the Food and Agriculture Organization.
 - [Regeneration International](https://regenerationinternational.org/) – Movement supporting regenerative agriculture.
 - [Open Food Network](https://about.openfoodnetwork.org/) – Open-source platform for local food distribution.
+- [EUDR Express Enterprise](https://mb-global-marketplace-commercial.pages.dev/) - Deterministic Windows x64 geospatial due diligence suite for EU Deforestation Regulation (EUDR) compliance, CAR SIRGAS2000-to-WGS84 reprojection, and TRACES NT evidence workflows.
 
 ## Circular Economy & Zero Waste
 
