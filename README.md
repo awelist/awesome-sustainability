@@ -64,6 +64,7 @@ Sustainability focuses on balancing environmental, social, and economic needs to
 ## Carbon Tracking & Offsets
 
 - [Awesome Carbon Accounting & Offsets](https://github.com/awesomelistsio/awesome-carbon-accounting-offsets) – Curated list of carbon tracking and offset tools.
+- [CBAM Factory File](https://cbamfactoryfile.com/calculator) – Free EU CBAM net certificate liability calculator and emissions data-preparation software for non-EU exporters. Not an accredited verifier.
 - [CDR.fyi](https://www.cdr.fyi/) – Live database of carbon removal purchases.
 - [Pachama](https://pachama.com/) – Technology platform for forest carbon credits and nature-based solutions.
 
