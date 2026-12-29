@@ -82,6 +82,7 @@ Sustainability focuses on balancing environmental, social, and economic needs to
 - [Ellen MacArthur Foundation](https://ellenmacarthurfoundation.org/) – Global leader on circular economy strategy and innovation.
 - [ShareWaste](https://sharewaste.com/) – App that connects people with food scraps to composters.
 - [Precious Plastic](https://preciousplastic.com/) – Open-source project for plastic recycling systems.
+- [EU Packaging EPR Toolkit](https://github.com/ww1049282751/eu-packaging-epr-toolkit) – Open JSON datasets (EU 97/129/EC, EU-27 packaging EPR registries, PPWR milestones) and zero-dependency Node.js/Python CLIs for estimating e-commerce packaging waste weights locally.
 
 ## Policy & Advocacy
 
