@@ -76,6 +76,7 @@ Sustainability focuses on balancing environmental, social, and economic needs to
 - [FAO Agroecology Knowledge Hub](https://www.fao.org/agroecology/en/) – Resources from the Food and Agriculture Organization.
 - [Regeneration International](https://regenerationinternational.org/) – Movement supporting regenerative agriculture.
 - [Open Food Network](https://about.openfoodnetwork.org/) – Open-source platform for local food distribution.
+- [US Home Environmental & Soil Testing Open Data (2027)](https://github.com/founden-bot/us-home-environmental-testing-data) - CC BY 4.0 datasets of 32 US state land-grant university soil testing labs (median $16, free states and counties), 1,475 certified private well-water labs across 49 states, and 51-state + 79-county free radon test kits ([Zenodo DOI](https://doi.org/10.5281/zenodo.25801376), [Labweave Soil & Well Guides](https://labweave.co/blog/soil-test-cost)).
 
 ## Circular Economy & Zero Waste
 
